@@ -14,3 +14,6 @@ Clone the repository:
 
 ```bash
 git clone https://github.com/yourusername/minimaxbot.git
+
+## Author
+Created by **Youssef Baydoun**
